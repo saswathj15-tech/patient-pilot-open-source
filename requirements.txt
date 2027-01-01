@@ -1,0 +1,16 @@
+Django>=5.2,<6.0
+whitenoise>=6.8,<7.0
+dj-database-url>=2.2,<3.0
+psycopg[binary]>=3.2,<4.0
+
+google-auth>=2.40,<3.0
+requests>=2.32,<3.0
+
+# Free offline Python speech recognition
+vosk==0.3.45
+
+# Production WSGI server
+gunicorn>=23.0,<24.0
+
+# Server-generated doctor-summary PDFs
+reportlab>=4.2,<5.0

@@ -1,0 +1,25 @@
+{
+  "name": "Patient Pilot",
+  "short_name": "Patient Pilot",
+  "description": "Your multilingual health companion",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#1f5f9f",
+  "icons": [
+    {
+      "src": "/static/core/patient-pilot-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/core/patient-pilot-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/"
+}
